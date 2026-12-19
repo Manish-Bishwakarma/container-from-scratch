@@ -1,0 +1,6 @@
+# the built binary
+/containers-from-scratch
+
+# Go test and profile output
+*.test
+*.prof
