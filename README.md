@@ -2,6 +2,8 @@
 
 A minimal container runtime in Go. It runs a command inside an isolated environment using only Linux kernel primitives: **namespaces**, **chroot** and **cgroup v2**. No Docker, no runc, nothing outside Go's standard library.
 
+📝 [Project Documentation](https://github.com/Manish-Royan/devops-learning-lab/tree/main/projects/go-infra-projects/building-container-from-scratch-in-go) 
+
 ## What this is
 
 This project implements, in about 200 lines of Go, the core of what `docker run` does: start a process, give it its own hostname, process tree, mount table and root filesystem, and cap its resource usage. It demonstrates that a container is an ordinary Linux process with isolation applied by the kernel, not a lightweight virtual machine.
